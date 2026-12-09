@@ -239,7 +239,7 @@
           "name": "D43",
           "description": "Crosswalk blur",
           "color": "#00897B",
-          "canonical_name": "context.road_marking",
+          "canonical_name": "context.road_marking.worn",
           "instances": 793
         },
         {
@@ -247,7 +247,7 @@
           "name": "D44",
           "description": "White line blur",
           "color": "#43A047",
-          "canonical_name": "context.road_marking",
+          "canonical_name": "context.road_marking.worn",
           "instances": 5057
         },
         {
@@ -548,7 +548,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Interconnected cracks dividing the pavement into roughly rectangular blocks, typically from shrinkage rather than traffic."
       },
       {
         "canonical_name": "crack.longitudinal",
@@ -572,7 +573,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Crack running roughly parallel to the road centreline."
       },
       {
         "canonical_name": "crack.transverse",
@@ -596,7 +598,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Crack running roughly perpendicular to the road centreline."
       },
       {
         "canonical_name": "crack.alligator",
@@ -618,7 +621,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Interconnected cracks forming small polygonal pieces like alligator skin, usually from fatigue under repeated wheel loads."
       },
       {
         "canonical_name": "pothole",
@@ -640,21 +644,27 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Bowl-shaped hole where pavement material has broken away."
       },
       {
-        "canonical_name": "context.road_marking",
-        "display_name": "Road Marking",
+        "canonical_name": "context.road_marking.worn",
+        "display_name": "Worn Road Marking",
+        "description": "Road marking that is faded or worn away, such as crosswalk or lane-line blur.",
         "damage_family": "context_non_damage",
-        "damage_subtype": "road_marking",
+        "damage_subtype": "worn_road_marking",
         "role": "context",
-        "semantic_role": "non_road_context",
+        "semantic_role": "road_feature",
         "training_role": "context",
-        "status": "stable",
+        "status": "provisional",
         "is_damage_target": false,
         "aliases": [
+          "worn road marking",
+          "faded road marking",
           "Crosswalk Blur",
           "White Line Blur",
+          "Pedestrian Crossing Blur",
+          "Lane Line Blur",
           "D43",
           "D44"
         ],
@@ -691,7 +701,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Manhole or utility access cover set in the road surface."
       },
       {
         "canonical_name": "repair.general",
@@ -712,7 +723,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Repaired pavement area, such as a patch or repaired crack, when the source does not give the repair type."
       }
     ],
     "damage_types": [
