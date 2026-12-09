@@ -19,7 +19,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v2"
+    "label_taxonomy_version": "road_damage_v2.1"
   },
   "imaging_setup": {
     "camera": "Crowdsensed smartphone, vehicle-mounted and drone images",
@@ -527,7 +527,7 @@
     "year": 2024
   },
   "class_taxonomy": {
-    "version": "road_damage_v2",
+    "version": "road_damage_v2.1",
     "classes": [
       {
         "canonical_name": "crack.block",
