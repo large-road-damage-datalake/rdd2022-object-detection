@@ -19,7 +19,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v2.1"
+    "label_taxonomy_version": "road_damage_v2.2"
   },
   "imaging_setup": {
     "camera": "Crowdsensed smartphone, vehicle-mounted and drone images",
@@ -184,7 +184,10 @@
           "description": "Block Crack",
           "color": "#6D4C41",
           "canonical_name": "crack.block",
-          "instances": 3
+          "instances": 3,
+          "source_values": [
+            "Block crack"
+          ]
         },
         {
           "id": 2,
@@ -192,15 +195,21 @@
           "description": "Longitudinal Crack",
           "color": "#D84315",
           "canonical_name": "crack.longitudinal",
-          "instances": 26017
+          "instances": 26017,
+          "source_values": [
+            "D00"
+          ]
         },
         {
           "id": 3,
           "name": "D01",
-          "description": "Longitudinal Crack (variant)",
+          "description": "Longitudinal construction joint crack",
           "color": "#FF7043",
           "canonical_name": "crack.longitudinal",
-          "instances": 179
+          "instances": 179,
+          "source_values": [
+            "D01"
+          ]
         },
         {
           "id": 4,
@@ -208,15 +217,21 @@
           "description": "Transverse Crack",
           "color": "#F4511E",
           "canonical_name": "crack.transverse",
-          "instances": 11830
+          "instances": 11830,
+          "source_values": [
+            "D10"
+          ]
         },
         {
           "id": 5,
           "name": "D11",
-          "description": "Transverse Crack (variant)",
+          "description": "Transverse construction joint crack",
           "color": "#FF8A65",
           "canonical_name": "crack.transverse",
-          "instances": 45
+          "instances": 45,
+          "source_values": [
+            "D11"
+          ]
         },
         {
           "id": 6,
@@ -224,7 +239,10 @@
           "description": "Alligator Crack",
           "color": "#3949AB",
           "canonical_name": "crack.alligator",
-          "instances": 10617
+          "instances": 10617,
+          "source_values": [
+            "D20"
+          ]
         },
         {
           "id": 7,
@@ -232,7 +250,10 @@
           "description": "Pothole",
           "color": "#5E35B1",
           "canonical_name": "pothole",
-          "instances": 6544
+          "instances": 6544,
+          "source_values": [
+            "D40"
+          ]
         },
         {
           "id": 8,
@@ -240,7 +261,10 @@
           "description": "Crosswalk blur",
           "color": "#00897B",
           "canonical_name": "context.road_marking.worn",
-          "instances": 793
+          "instances": 793,
+          "source_values": [
+            "D43"
+          ]
         },
         {
           "id": 9,
@@ -248,7 +272,10 @@
           "description": "White line blur",
           "color": "#43A047",
           "canonical_name": "context.road_marking.worn",
-          "instances": 5057
+          "instances": 5057,
+          "source_values": [
+            "D44"
+          ]
         },
         {
           "id": 10,
@@ -256,7 +283,10 @@
           "description": "Manhole Cover",
           "color": "#546E7A",
           "canonical_name": "context.manhole",
-          "instances": 3581
+          "instances": 3581,
+          "source_values": [
+            "D50"
+          ]
         },
         {
           "id": 11,
@@ -264,9 +294,16 @@
           "description": "Repair patch",
           "color": "#8E24AA",
           "canonical_name": "repair.general",
-          "instances": 1046
+          "instances": 1046,
+          "source_values": [
+            "Repair"
+          ]
         }
-      ]
+      ],
+      "label_encoding": {
+        "kind": "label_name",
+        "note": "Each object is labelled by a class name in the source annotation files; source_values lists the exact names used."
+      }
     }
   ],
   "statistics": {
@@ -527,7 +564,7 @@
     "year": 2024
   },
   "class_taxonomy": {
-    "version": "road_damage_v2.1",
+    "version": "road_damage_v2.2",
     "classes": [
       {
         "canonical_name": "crack.block",
@@ -540,14 +577,14 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "Block crack"
+          "Block Crack"
         ],
         "source_labels": [
           "Block crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Interconnected cracks dividing the pavement into roughly rectangular blocks, typically from shrinkage rather than traffic."
       },
@@ -572,9 +609,10 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "lossy",
         "mapping_confidence": "high",
-        "description": "Crack running roughly parallel to the road centreline."
+        "description": "Crack running roughly parallel to the road centreline.",
+        "mapping_note": "Merged into crack.longitudinal with D00; the construction-joint distinction is not kept."
       },
       {
         "canonical_name": "crack.transverse",
@@ -597,9 +635,10 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "lossy",
         "mapping_confidence": "high",
-        "description": "Crack running roughly perpendicular to the road centreline."
+        "description": "Crack running roughly perpendicular to the road centreline.",
+        "mapping_note": "Merged into crack.transverse with D10; the construction-joint distinction is not kept."
       },
       {
         "canonical_name": "crack.alligator",
@@ -645,26 +684,21 @@
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
         "mapping_confidence": "high",
-        "description": "Bowl-shaped hole where pavement material has broken away."
+        "description": "Bowl-shaped hole where pavement material has broken away.",
+        "mapping_note": "Pothole in RDD2022; the original Japanese RDD definition of D40 also covered rutting, bumps and separation."
       },
       {
         "canonical_name": "context.road_marking.worn",
         "display_name": "Worn Road Marking",
-        "description": "Road marking that is faded or worn away, such as crosswalk or lane-line blur.",
         "damage_family": "context_non_damage",
         "damage_subtype": "worn_road_marking",
         "role": "context",
         "semantic_role": "road_feature",
         "training_role": "context",
-        "status": "provisional",
+        "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "worn road marking",
-          "faded road marking",
-          "Crosswalk Blur",
-          "White Line Blur",
-          "Pedestrian Crossing Blur",
-          "Lane Line Blur",
+          "Worn Road Marking",
           "D43",
           "D44"
         ],
@@ -674,8 +708,10 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_type": "lossy",
+        "mapping_confidence": "high",
+        "description": "Road marking that is faded or worn away, such as crosswalk or lane-line blur.",
+        "mapping_note": "Merges distinct source labels into one class: D43, D44."
       },
       {
         "canonical_name": "context.manhole",
@@ -685,14 +721,10 @@
         "role": "context",
         "semantic_role": "road_feature",
         "training_role": "context",
-        "status": "dataset_specific",
+        "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "manhole",
           "Manhole",
-          "manhole cover",
-          "Manhole Cover",
-          "manhole_cover",
           "D50"
         ],
         "source_labels": [
@@ -722,7 +754,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Repaired pavement area, such as a patch or repaired crack, when the source does not give the repair type."
       }
