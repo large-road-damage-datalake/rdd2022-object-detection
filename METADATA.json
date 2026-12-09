@@ -4,7 +4,7 @@
     "id": "rdd2022-object-detection",
     "name": "RDD2022",
     "short_name": "rdd2022-od",
-    "description": "Object detection packaging of RDD2022, a multi-national road damage dataset released through CRDDC 2022.",
+    "description": "RDD2022 is a multi-national road damage dataset released through the CRDDC 2022 challenge.",
     "year": 2022
   },
   "project_context": {
