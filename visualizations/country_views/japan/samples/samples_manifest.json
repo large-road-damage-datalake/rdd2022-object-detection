@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c6_D00-D10-D20.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Japan/train/images\\Japan_011172.jpg",
+      "source": "Japan_011172.jpg",
       "classes": [
         "D00",
         "D10",
@@ -29,7 +29,7 @@
     },
     {
       "file": "sample_02_c4_D00-D10-D20.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Japan/train/images\\Japan_000000.jpg",
+      "source": "Japan_000000.jpg",
       "classes": [
         "D00",
         "D10",
@@ -54,7 +54,7 @@
     },
     {
       "file": "sample_03_c2_D40-D44.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Japan/train/images\\Japan_005586.jpg",
+      "source": "Japan_005586.jpg",
       "classes": [
         "D40",
         "D44"
@@ -77,7 +77,7 @@
     },
     {
       "file": "sample_04_c1_D40.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Japan/train/images\\Japan_002793.jpg",
+      "source": "Japan_002793.jpg",
       "classes": [
         "D40"
       ],
@@ -99,7 +99,7 @@
     },
     {
       "file": "sample_05_c3_D10-D20-D44.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Japan/train/images\\Japan_008378.jpg",
+      "source": "Japan_008378.jpg",
       "classes": [
         "D10",
         "D20",
@@ -123,7 +123,7 @@
     },
     {
       "file": "sample_06_c3_D00-D20-D43.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Japan/train/images\\Japan_013132.jpg",
+      "source": "Japan_013132.jpg",
       "classes": [
         "D00",
         "D20",
@@ -147,7 +147,7 @@
     },
     {
       "file": "sample_07_c1_D10.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Japan/train/images\\Japan_009775.jpg",
+      "source": "Japan_009775.jpg",
       "classes": [
         "D10"
       ],
@@ -169,7 +169,7 @@
     },
     {
       "file": "sample_08_c2_D00-D10.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Japan/train/images\\Japan_001396.jpg",
+      "source": "Japan_001396.jpg",
       "classes": [
         "D00",
         "D10"
@@ -192,7 +192,7 @@
     },
     {
       "file": "sample_09_c2_D00-D50.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Japan/train/images\\Japan_004189.jpg",
+      "source": "Japan_004189.jpg",
       "classes": [
         "D00",
         "D50"
@@ -215,7 +215,7 @@
     },
     {
       "file": "sample_10_c3_D00-D20-D44.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Japan/train/images\\Japan_006983.jpg",
+      "source": "Japan_006983.jpg",
       "classes": [
         "D00",
         "D20",

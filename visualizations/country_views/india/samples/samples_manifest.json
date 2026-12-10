@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c4_D00-D20-D40.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/India/train/images\\India_004398.jpg",
+      "source": "India_004398.jpg",
       "classes": [
         "D00",
         "D20",
@@ -27,7 +27,7 @@
     },
     {
       "file": "sample_02_c1_D40.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/India/train/images\\India_009890.jpg",
+      "source": "India_009890.jpg",
       "classes": [
         "D40"
       ],
@@ -49,7 +49,7 @@
     },
     {
       "file": "sample_03_c1_D40.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/India/train/images\\India_000005.jpg",
+      "source": "India_000005.jpg",
       "classes": [
         "D40"
       ],
@@ -71,7 +71,7 @@
     },
     {
       "file": "sample_04_c1_D00.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/India/train/images\\India_007146.jpg",
+      "source": "India_007146.jpg",
       "classes": [
         "D00"
       ],
@@ -93,7 +93,7 @@
     },
     {
       "file": "sample_05_c3_D00-D20-D40.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/India/train/images\\India_002201.jpg",
+      "source": "India_002201.jpg",
       "classes": [
         "D00",
         "D20",
@@ -117,7 +117,7 @@
     },
     {
       "file": "sample_06_c2_D00-D40.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/India/train/images\\India_005774.jpg",
+      "source": "India_005774.jpg",
       "classes": [
         "D00",
         "D40"
@@ -140,7 +140,7 @@
     },
     {
       "file": "sample_07_c1_D50.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/India/train/images\\India_008518.jpg",
+      "source": "India_008518.jpg",
       "classes": [
         "D50"
       ],
@@ -162,7 +162,7 @@
     },
     {
       "file": "sample_08_c2_D00-D40.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/India/train/images\\India_001103.jpg",
+      "source": "India_001103.jpg",
       "classes": [
         "D00",
         "D40"
@@ -185,7 +185,7 @@
     },
     {
       "file": "sample_09_c2_D00-D44.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/India/train/images\\India_003299.jpg",
+      "source": "India_003299.jpg",
       "classes": [
         "D00",
         "D44"
@@ -208,7 +208,7 @@
     },
     {
       "file": "sample_10_c1_D00.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/India/train/images\\India_005086.jpg",
+      "source": "India_005086.jpg",
       "classes": [
         "D00"
       ],

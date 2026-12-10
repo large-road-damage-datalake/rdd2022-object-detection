@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c4_D00-D20-D40.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/China_MotorBike/train/images\\China_MotorBike_000882.jpg",
+      "source": "China_MotorBike_000882.jpg",
       "classes": [
         "D00",
         "D20",
@@ -27,7 +27,7 @@
     },
     {
       "file": "sample_02_c2_D00-D11.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/India/train/images\\India_000078.jpg",
+      "source": "India_000078.jpg",
       "classes": [
         "D00",
         "D11"
@@ -50,7 +50,7 @@
     },
     {
       "file": "sample_03_c1_D01.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/India/train/images\\India_000821.jpg",
+      "source": "India_000821.jpg",
       "classes": [
         "D01"
       ],
@@ -72,7 +72,7 @@
     },
     {
       "file": "sample_04_c2_D43-D50.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Japan/train/images\\Japan_003231.jpg",
+      "source": "Japan_003231.jpg",
       "classes": [
         "D43",
         "D50"
@@ -95,7 +95,7 @@
     },
     {
       "file": "sample_05_c5_D00-D10-D20.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Japan/train/images\\Japan_000277.jpg",
+      "source": "Japan_000277.jpg",
       "classes": [
         "D00",
         "D10",
@@ -121,7 +121,7 @@
     },
     {
       "file": "sample_06_c1_D20.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/United_States/train/images\\United_States_003995.jpg",
+      "source": "United_States_003995.jpg",
       "classes": [
         "D20"
       ],
@@ -143,7 +143,7 @@
     },
     {
       "file": "sample_07_c3_D00-D10-Repair.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/China_MotorBike/train/images\\China_MotorBike_000319.jpg",
+      "source": "China_MotorBike_000319.jpg",
       "classes": [
         "D00",
         "D10",
@@ -167,7 +167,7 @@
     },
     {
       "file": "sample_08_c6_D00-D10-D20.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Japan/train/images\\Japan_011172.jpg",
+      "source": "Japan_011172.jpg",
       "classes": [
         "D00",
         "D10",
@@ -194,7 +194,7 @@
     },
     {
       "file": "sample_09_c2_D10-D20.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Norway/train/images\\Norway_001808.jpg",
+      "source": "Norway_001808.jpg",
       "classes": [
         "D10",
         "D20"
@@ -217,7 +217,7 @@
     },
     {
       "file": "sample_10_c3_Block_crack-D00-D10.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/China_Drone/train/images\\China_Drone_000835.jpg",
+      "source": "China_Drone_000835.jpg",
       "classes": [
         "Block crack",
         "D00",

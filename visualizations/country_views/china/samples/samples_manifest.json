@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c5_D00-D10-D20.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/China_MotorBike/train/images\\China_MotorBike_001532.jpg",
+      "source": "China_MotorBike_001532.jpg",
       "classes": [
         "D00",
         "D10",
@@ -28,7 +28,7 @@
     },
     {
       "file": "sample_02_c4_D00-D10-D20.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/China_Drone/train/images\\China_Drone_001369.jpg",
+      "source": "China_Drone_001369.jpg",
       "classes": [
         "D00",
         "D10",
@@ -53,7 +53,7 @@
     },
     {
       "file": "sample_03_c3_D00-D20-Repair.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/China_MotorBike/train/images\\China_MotorBike_000000.jpg",
+      "source": "China_MotorBike_000000.jpg",
       "classes": [
         "D00",
         "D20",
@@ -77,7 +77,7 @@
     },
     {
       "file": "sample_04_c1_D10.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/China_Drone/train/images\\China_Drone_000000.jpg",
+      "source": "China_Drone_000000.jpg",
       "classes": [
         "D10"
       ],
@@ -99,7 +99,7 @@
     },
     {
       "file": "sample_05_c1_D00.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/China_MotorBike/train/images\\China_MotorBike_000766.jpg",
+      "source": "China_MotorBike_000766.jpg",
       "classes": [
         "D00"
       ],
@@ -121,7 +121,7 @@
     },
     {
       "file": "sample_06_c1_D00.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/China_Drone/train/images\\China_Drone_002400.jpg",
+      "source": "China_Drone_002400.jpg",
       "classes": [
         "D00"
       ],
@@ -143,7 +143,7 @@
     },
     {
       "file": "sample_07_c1_D10.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/China_MotorBike/train/images\\China_MotorBike_001976.jpg",
+      "source": "China_MotorBike_001976.jpg",
       "classes": [
         "D10"
       ],
@@ -165,7 +165,7 @@
     },
     {
       "file": "sample_08_c1_Repair.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/China_Drone/train/images\\China_Drone_000685.jpg",
+      "source": "China_Drone_000685.jpg",
       "classes": [
         "Repair"
       ],
@@ -187,7 +187,7 @@
     },
     {
       "file": "sample_09_c1_D10.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/China_MotorBike/train/images\\China_MotorBike_001149.jpg",
+      "source": "China_MotorBike_001149.jpg",
       "classes": [
         "D10"
       ],
@@ -209,7 +209,7 @@
     },
     {
       "file": "sample_10_c1_D00.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/China_Drone/train/images\\China_Drone_001884.jpg",
+      "source": "China_Drone_001884.jpg",
       "classes": [
         "D00"
       ],

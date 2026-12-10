@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c4_D00-D10-D20.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Czech/train/images\\Czech_003072.jpg",
+      "source": "Czech_003072.jpg",
       "classes": [
         "D00",
         "D10",
@@ -27,7 +27,7 @@
     },
     {
       "file": "sample_02_c1_D00.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Czech/train/images\\Czech_000006.jpg",
+      "source": "Czech_000006.jpg",
       "classes": [
         "D00"
       ],
@@ -49,7 +49,7 @@
     },
     {
       "file": "sample_03_c1_D00.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Czech/train/images\\Czech_001544.jpg",
+      "source": "Czech_001544.jpg",
       "classes": [
         "D00"
       ],
@@ -71,7 +71,7 @@
     },
     {
       "file": "sample_04_c1_D10.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Czech/train/images\\Czech_000775.jpg",
+      "source": "Czech_000775.jpg",
       "classes": [
         "D10"
       ],
@@ -93,7 +93,7 @@
     },
     {
       "file": "sample_05_c1_D00.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Czech/train/images\\Czech_002304.jpg",
+      "source": "Czech_002304.jpg",
       "classes": [
         "D00"
       ],
@@ -115,7 +115,7 @@
     },
     {
       "file": "sample_06_c1_D00.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Czech/train/images\\Czech_003589.jpg",
+      "source": "Czech_003589.jpg",
       "classes": [
         "D00"
       ],
@@ -137,7 +137,7 @@
     },
     {
       "file": "sample_07_c1_D00.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Czech/train/images\\Czech_001159.jpg",
+      "source": "Czech_001159.jpg",
       "classes": [
         "D00"
       ],
@@ -159,7 +159,7 @@
     },
     {
       "file": "sample_08_c1_D40.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Czech/train/images\\Czech_000392.jpg",
+      "source": "Czech_000392.jpg",
       "classes": [
         "D40"
       ],
@@ -181,7 +181,7 @@
     },
     {
       "file": "sample_09_c1_D10.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Czech/train/images\\Czech_002689.jpg",
+      "source": "Czech_002689.jpg",
       "classes": [
         "D10"
       ],
@@ -203,7 +203,7 @@
     },
     {
       "file": "sample_10_c1_D10.jpg",
-      "source": "D:/PhD/Datasets/object_detection/RDD2022/Czech/train/images\\Czech_001922.jpg",
+      "source": "Czech_001922.jpg",
       "classes": [
         "D10"
       ],
